@@ -1,0 +1,25 @@
+package koda.helpdesk.audit.model;
+
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
+
+@Getter
+@RequiredArgsConstructor
+public enum AuditAction {
+  LOGIN_SUCCESS("USER"),
+  LOGIN_FAILED("USER"),
+  USER_ROLE_CHANGED("USER"),
+  USER_ACTIVATED("USER"),
+  USER_DEACTIVATED("USER"),
+  SUPPORT_TEAM_CHANGED("SUPPORT_TEAM"),
+  CATEGORY_CREATED("CATEGORY"),
+  CATEGORY_UPDATED("CATEGORY"),
+  TICKET_ASSIGNED("TICKET"),
+  TICKET_REASSIGNED("TICKET"),
+  TICKET_STATUS_CHANGED("TICKET"),
+  APPROVAL_APPROVED("TICKET_APPROVAL"),
+  APPROVAL_REJECTED("TICKET_APPROVAL"),
+  REPORT_EXPORT_REQUESTED("REPORT");
+
+  private final String entityType;
+}
