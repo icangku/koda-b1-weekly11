@@ -1,8 +1,0 @@
-logging:
-  level:
-    root: WARN
-    koda.helpdesk: INFO
-
-app:
-  cors:
-    allowed-origins: -${FRONTEND_ORIGIN:https://kodadesk.example.com}

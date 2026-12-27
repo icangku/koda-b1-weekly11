@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@import 'inter-ui/inter-variable.css';
+
+@theme {
+  --font-sans: InterVariable, Inter, system-ui, sans-serif;
+
+  --color-surface: #ffffff;
+  --color-canvas: #f4f6fa;
+  --color-subtle: #f8fafc;
+  --color-field: #f1f5f9;
+  --color-line: #e2e8f0;
+
+  --color-primary: #244fc7;
+  --color-primary-soft: #eef2ff;
+
+  --color-ink: #192b4c;
+  --color-muted: #566881;
+  --color-secondary: #64748b;
+  --color-gray: #475569;
+
+  --color-nav: #14243e;
+  --color-nav-active: #244575;
+  --color-nav-account: #2d4260;
+  --color-nav-text: #c4d2e7;
+  --color-nav-icon: #a8b8d0;
+  --color-nav-label: #9fb2d0;
+  --color-nav-line: #334563;
+
+  --color-open: #1d4ed8;
+  --color-open-bg: #dbeafe;
+  --color-progress: #4338ca;
+  --color-progress-bg: #e0e7ff;
+  --color-green: #166534;
+  --color-green-bg: #dcfce7;
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fee2e2;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    /* The design uses Inter's text cut at every size. */
+    font-optical-sizing: none;
+  }
+
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
